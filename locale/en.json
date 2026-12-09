@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Tibetan UI",
+    "description": "Tibetan (བོད་ཡིག) interface for the whole Web UI. Adds བོད་ཡིག (Tibetan) to Settings → General → Language and translates 66 dictionaries — 2,900 strings — covering the sidebar and session list, right sidebar (files, terminal, embedded browser), every settings page, composer and chat, approvals and questions, plugin manager and market, schedules, trajectory, shortcuts, and document previews. Choose Tibetan in the Language row to switch; untranslated copy falls back to English and another language restores the original interface. The plugin changes text only and adds Tibetan-capable fonts; it sends no data anywhere.",
+    "detail": "docs/DETAIL.md"
+  }
+}

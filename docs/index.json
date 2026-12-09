@@ -1,0 +1,87 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Tibetan UI for DeepSeek Harness",
+    "zh": "DSH 藏文界面",
+    "bo": "DSH བོད་ཡིག་ངོས་འདྲ"
+  },
+  "description": {
+    "en": "A Tibetan language pack for the DeepSeek Harness Web UI.",
+    "zh": "DeepSeek Harness Web 界面的藏文语言包。",
+    "bo": "DeepSeek Harness Web ངོས་འདྲའི་བོད་ཡིག་སྐད་ཆའི་ཐུམ་སྒྲིག"
+  },
+  "metadata": {
+    "categories": {
+      "locale": {
+        "title": {
+          "en": "Language & locale",
+          "zh": "语言与区域",
+          "bo": "སྐད་ཡིག་དང་ས་ཁུལ"
+        }
+      }
+    },
+    "labels": {
+      "tibetan": {
+        "title": {
+          "en": "Tibetan",
+          "zh": "藏文",
+          "bo": "བོད་ཡིག"
+        }
+      },
+      "interface": {
+        "title": {
+          "en": "Full interface",
+          "zh": "全界面",
+          "bo": "ངོས་འདྲ་ཆ་ཚང"
+        }
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-tibetan-ui",
+      "title": {
+        "en": "Tibetan UI",
+        "zh": "藏文界面",
+        "bo": "བོད་ཡིག་ངོས་འདྲ"
+      },
+      "description": {
+        "en": "Switches the whole Web UI to Tibetan: 66 dictionaries and 2,900 translated strings, from the sidebar and settings to chat, plugins, schedules, trajectory and document previews.",
+        "zh": "把整个 Web 界面切换为藏文：66 个词典、2900 条译文，覆盖侧栏、设置、聊天、插件、日程、轨迹与文档预览。",
+        "bo": "Web ངོས་འདྲ་ཆ་ཚང་བོད་ཡིག་ཏུ་བསྒྱུར་བ། ཚིག་མཛོད་ 66 དང་ཡིག་ཐོ་ 2900 བསྒྱུར་ཡོད།"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cmVjdCB4PSI3LjYiIHk9IjkuNCIgd2lkdGg9IjIwLjgiIGhlaWdodD0iNC44IiByeD0iMS41IiBmaWxsPSIjQjQ1MDNGIi8+CiAgPHJlY3QgeD0iNyIgeT0iMTUuOCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjQuOCIgcng9IjEuNSIgZmlsbD0iI0MwOEEzRSIvPgogIDxyZWN0IHg9IjcuNiIgeT0iMjIuMiIgd2lkdGg9IjIwLjgiIGhlaWdodD0iNC44IiByeD0iMS41IiBmaWxsPSIjQjQ1MDNGIi8+CiAgPHJlY3QgeD0iMTYuMiIgeT0iOC42IiB3aWR0aD0iMy42IiBoZWlnaHQ9IjE5LjIiIHJ4PSIxLjMiIGZpbGw9IiM3QTJFMjgiLz4KPC9zdmc+Cg==",
+      "author": "dsh-tibetan-ui contributors",
+      "homepage": "https://github.com/Zaxijiang/dsh-tibetan-ui",
+      "repository": {
+        "url": "https://github.com/Zaxijiang/dsh-tibetan-ui"
+      },
+      "metadata": {
+        "category": "locale",
+        "keywords": [
+          "tibetan",
+          "locale",
+          "i18n",
+          "interface"
+        ],
+        "labels": [
+          "tibetan",
+          "interface"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796814831,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}
