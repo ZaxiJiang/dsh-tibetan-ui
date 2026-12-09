@@ -82,7 +82,11 @@ git push
 3. `node scripts/make-index.mjs --source git` 或默认 npm 源，提交并推送
 4. Discover 中会出现 **Update available**
 
-## 6. 安全与信任
+## 6. 可选：启用 GitHub Actions
+
+`extras/workflows/` 里放着两个工作流示例（npm 发布、Pages 部署）。推送到 `.github/workflows/` 需要 token 带 **workflow** 权限，否则 GitHub 会拒绝包含这些文件的推送。启用 Pages 时用仓库设置或 API 即可，不必启用工作流；需要自动发布时，把文件复制到 `.github/workflows/`，并用带 workflow 权限的 token 推送。
+
+## 7. 安全与信任
 
 - 索引是第三方内容：只添加你信任的索引地址；安装后的插件以你的权限运行。
 - 本插件只注册界面语言与字体样式，不联网、不写配置；代码全部在本仓库，欢迎审阅。

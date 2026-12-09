@@ -34,6 +34,8 @@ DSH（DeepSeek Harness）默认只有中文、英文等界面语言。安装本�
 
 ## 安装
 
+> 索引当前指向 Git 源（固定到某个 commit），**无需先发布 npm** 即可安装；发布 npm 只是额外方便按包名安装。
+
 ### 方式一：插件市场（推荐，可被搜索到）
 
 1. 打开 DSH 侧栏 **Plugin Market**（或 Plugins 页的 **Discover** 标签）；
