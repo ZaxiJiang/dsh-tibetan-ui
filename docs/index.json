@@ -73,11 +73,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1796816909,
+          "publishTimestamp": 1796817009,
           "source": {
             "type": "git",
             "url": "https://github.com/Zaxijiang/dsh-tibetan-ui.git",
-            "commit": "3962c6789287418a4433e181933942d72c4334d4"
+            "commit": "468241e997ab298b825a653c9d52843ec4dc4f79"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5"
